@@ -21,8 +21,8 @@ function generateEmailHtml(dealsMap: Map<string, Deal[]>): string {
           const savings = Math.round(parseFloat(deal.savings));
           return `
             <tr style="border-bottom: 1px solid #eee;">
-              <td style="padding: 8px 0;">
-                <a href="https://www.cheapshark.com/deal/${deal.dealID}" style="color: #0066cc; text-decoration: none; font-weight: bold;">${deal.title}</a>
+              <td style="padding: 8px 0; color: #0066cc; font-weight: bold;">
+                ${deal.title}
               </td>
               <td style="padding: 8px; text-align: right;">$${deal.salePrice}</td>
               <td style="padding: 8px; text-align: right; color: #666; text-decoration: line-through;">$${deal.normalPrice}</td>

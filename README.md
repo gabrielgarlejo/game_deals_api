@@ -4,7 +4,7 @@ Sends game deals to your email every 3 days. Uses CheapShark API + Resend.
 
 ## Tech Stack
 
-Node.js, TypeScript, Resend, node-cron, PM2
+Node.js, TypeScript, Resend, node-cron, PM2, Frankfurter (exchange rates)
 
 ## Quick Start
 

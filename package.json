@@ -1,15 +1,20 @@
 {
-  "name": "game_deals_api",
+  "name": "game-deals-email",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "tsx src/index.ts"
+    "start": "tsx src/index.ts",
+    "send": "tsx src/index.ts -- --run",
+    "pm2:start": "pm2 start src/index.ts",
+    "pm2:stop": "pm2 stop game-deals-email",
+    "pm2:restart": "pm2 restart game-deals-email",
+    "pm2:logs": "pm2 logs game-deals-email",
+    "pm2:save": "pm2 save"
   },
-  "keywords": [],
+  "keywords": ["game-deals", "cheapshark", "email", "cron"],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Cron job that sends game deals via email every 3 days",
   "dependencies": {
     "cheapshark-ts": "^1.2.1",
     "dotenv": "^17.4.2",
@@ -20,5 +25,12 @@
     "@types/node": "^25.6.0",
     "tsx": "^4.21.0",
     "typescript": "^6.0.3"
+  },
+  "pm2": {
+    "name": "game-deals-email",
+    "script": "src/index.ts",
+    "interpreter": "tsx",
+    "watch": false,
+    "restart_delay": 4000
   }
 }

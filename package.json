@@ -1,14 +1,14 @@
 {
-  "name": "game-deals-email",
+  "name": "game-deals-digest",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
     "start": "tsx src/index.ts",
     "send": "tsx src/index.ts -- --run",
     "pm2:start": "pm2 start src/index.ts",
-    "pm2:stop": "pm2 stop game-deals-email",
-    "pm2:restart": "pm2 restart game-deals-email",
-    "pm2:logs": "pm2 logs game-deals-email",
+    "pm2:stop": "pm2 stop game-deals-digest",
+    "pm2:restart": "pm2 restart game-deals-digest",
+    "pm2:logs": "pm2 logs game-deals-digest",
     "pm2:save": "pm2 save"
   },
   "keywords": ["game-deals", "cheapshark", "email", "cron"],
@@ -27,7 +27,7 @@
     "typescript": "^6.0.3"
   },
   "pm2": {
-    "name": "game-deals-email",
+    "name": "game-deals-digest",
     "script": "src/index.ts",
     "interpreter": "tsx",
     "watch": false,

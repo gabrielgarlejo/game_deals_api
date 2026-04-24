@@ -1,4 +1,4 @@
-# Game Deals Email
+# Game Deals Digest
 
 Sends game deals to your email every 3 days. Uses CheapShark API + Resend.
 
@@ -26,7 +26,7 @@ pm2 start src/index.ts   # Production (background)
 ```bash
 pm2 status
 pm2 logs
-pm2 stop game-deals-email
+pm2 stop game-deals-digest
 ```
 
 ## Customize

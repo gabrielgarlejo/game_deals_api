@@ -9,7 +9,9 @@
     "pm2:stop": "pm2 stop game-deals-digest",
     "pm2:restart": "pm2 restart game-deals-digest",
     "pm2:logs": "pm2 logs game-deals-digest",
-    "pm2:save": "pm2 save"
+    "pm2:save": "pm2 save",
+    "pm2:startup": "pm2 startup",
+    "pm2:enable": "pm2 start src/index.ts && pm2 save"
   },
   "keywords": ["game-deals", "cheapshark", "email", "cron"],
   "author": "",

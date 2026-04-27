@@ -1,4 +1,12 @@
-export const STORES = ['1', '7', '3', '11', '27', '15', '25'];
+export enum STORES {
+  STEAM = '1',
+  GOG = '7',
+  GREENMAN_GAMING = '3',
+  HUMBLE_STORE = '11',
+  GAMESPLANET = '27',
+  FANATICAL = '15',
+  EPIC_GAMES = '25',
+}
 
 export const MAX_GAMES = 10;
 export const MIN_SAVINGS = 50;

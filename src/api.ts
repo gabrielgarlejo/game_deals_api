@@ -19,7 +19,7 @@ export async function fetchStores(): Promise<Map<string, string>> {
   
   const storeMap = new Map<string, string>();
   stores.forEach(store => {
-    if (STORES.includes(store.storeID)) {
+    if (Object.values(STORES).includes(store.storeID as STORES)) {
       storeMap.set(store.storeID, store.storeName);
     }
   });
